@@ -32,8 +32,8 @@ We will follow this exact sequence:
 - **Topic 09:** [Network Communication](./09_network_communication.md)
 
 ### 1.5 Transmission Media & Physical Layer
-- Wireless Networking *(Next: Topic 10)*
-- Ethernet Standards
+- **Topic 10:** [Wireless Networking](./10_wireless_networking.md)
+- Ethernet Standards *(Next: Topic 11)*
 - Optical Fiber
 - Copper Cabling
 - Network Transceivers
