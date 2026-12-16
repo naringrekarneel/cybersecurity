@@ -36,8 +36,8 @@ We will follow this exact sequence:
 - **Topic 11:** [Ethernet Standards](./11_ethernet_standards.md)
 - **Topic 12:** [Optical Fiber](./12_optical_fiber.md)
 - **Topic 13:** [Copper Cabling](./13_copper_cabling.md)
-- Network Transceivers *(Next: Topic 14)*
-- Fiber Connectors
+- **Topic 14:** [Network Transceivers](./14_network_transceivers.md)
+- Fiber Connectors *(Next: Topic 15)*
 - Copper Connectors
 
 ### 1.6 Network Topologies & Architectures
