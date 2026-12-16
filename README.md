@@ -1,0 +1,8 @@
+# Cybersecurity & Networking Study Notes
+
+Structured study notes, diagrams, and exam/interview prep for cybersecurity and networking fundamentals.
+
+## Modules
+
+- **[Network (Domain 1.0 — Networking Concepts)](./network/00_roadmap.md)**
+  - [Topic 01 — Understanding the OSI Model](./network/01_understanding_the_osi_model.md)

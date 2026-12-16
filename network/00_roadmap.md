@@ -1,0 +1,63 @@
+# Domain 1.0 — Networking Concepts: Complete Learning Roadmap
+
+> **Approach:** CompTIA Network+ / Cybersecurity Networking Course  
+> **Level:** Beginner $\to$ Advanced $\cdot$ **Focus:** Exam + Interview Prep, Troubleshooting & Security  
+> **Scope:** 31 Topics (covering every listed topic below)
+
+## Course Goal
+
+Build strong networking fundamentals first, then connect everything to real-world networking, troubleshooting, and security—understanding what happens when data travels from your laptop to a server, where things can go wrong, and how attackers exploit network weaknesses.
+
+---
+
+## Complete Learning Roadmap
+
+We will follow this exact sequence:
+
+### 1.1 The OSI Model
+- **Topic 01:** [Understanding the OSI Model](./01_understanding_the_osi_model.md)
+
+### 1.2 Network Appliances & Applications
+- Networking Devices *(Next: Topic 02)*
+- Networking Functions
+
+### 1.3 Cloud Concepts
+- Designing the Cloud
+- Cloud Models
+
+### 1.4 Ports, Protocols & Traffic Types
+- Introduction to IP
+- Common Ports
+- Other Useful Protocols
+- Network Communication
+
+### 1.5 Transmission Media & Physical Layer
+- Wireless Networking
+- Ethernet Standards
+- Optical Fiber
+- Copper Cabling
+- Network Transceivers
+- Fiber Connectors
+- Copper Connectors
+
+### 1.6 Network Topologies & Architectures
+- Network Topologies
+- Network Architectures
+
+### 1.7 IPv4 Addressing & Subnetting
+- Binary Math
+- IPv4 Addressing
+- Classful Subnetting
+- IPv4 Subnet Masks
+- Calculating IPv4 Subnets and Hosts
+- Magic Number Subnetting
+- Seven Second Subnetting
+
+### 1.8 Modern Network Environments & IPv6
+- Software Defined Networking (SDN)
+- Virtual Extensible LAN (VXLAN)
+- Zero Trust Architecture
+- Infrastructure as Code (IaC)
+- IPv6 Addressing
+
+> **Note:** Your original numbering has 31 entries because the first OSI topic is included separately. Every listed topic will be covered in order.
