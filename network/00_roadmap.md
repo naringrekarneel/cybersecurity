@@ -23,10 +23,10 @@ We will follow this exact sequence:
 
 ### 1.3 Cloud Concepts
 - **Topic 04:** [Designing the Cloud](./04_designing_the_cloud.md)
-- Cloud Models *(Next: Topic 05)*
+- **Topic 05:** [Cloud Models](./05_cloud_models.md)
 
 ### 1.4 Ports, Protocols & Traffic Types
-- Introduction to IP
+- Introduction to IP *(Next: Topic 06)*
 - Common Ports
 - Other Useful Protocols
 - Network Communication

@@ -9,3 +9,4 @@ Structured study notes, diagrams, and exam/interview prep for cybersecurity and 
   - [Topic 02 — Networking Devices](./network/02_networking_devices.md)
   - [Topic 03 — Networking Functions](./network/03_networking_functions.md)
   - [Topic 04 — Designing the Cloud](./network/04_designing_the_cloud.md)
+  - [Topic 05 — Cloud Models](./network/05_cloud_models.md)
