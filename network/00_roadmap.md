@@ -34,8 +34,8 @@ We will follow this exact sequence:
 ### 1.5 Transmission Media & Physical Layer
 - **Topic 10:** [Wireless Networking](./10_wireless_networking.md)
 - **Topic 11:** [Ethernet Standards](./11_ethernet_standards.md)
-- Optical Fiber *(Next: Topic 12)*
-- Copper Cabling
+- **Topic 12:** [Optical Fiber](./12_optical_fiber.md)
+- Copper Cabling *(Next: Topic 13)*
 - Network Transceivers
 - Fiber Connectors
 - Copper Connectors
