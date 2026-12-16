@@ -38,10 +38,10 @@ We will follow this exact sequence:
 - **Topic 13:** [Copper Cabling](./13_copper_cabling.md)
 - **Topic 14:** [Network Transceivers](./14_network_transceivers.md)
 - **Topic 15:** [Fiber Connectors](./15_fiber_connectors.md)
-- Copper Connectors *(Next: Topic 16)*
+- **Topic 16:** [Copper Connectors](./16_copper_connectors.md)
 
 ### 1.6 Network Topologies & Architectures
-- Network Topologies
+- Network Topologies *(Next: Topic 17)*
 - Network Architectures
 
 ### 1.7 IPv4 Addressing & Subnetting

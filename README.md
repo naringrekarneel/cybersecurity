@@ -20,3 +20,4 @@ Structured study notes, diagrams, and exam/interview prep for cybersecurity and 
   - [Topic 13 — Copper Cabling](./network/13_copper_cabling.md)
   - [Topic 14 — Network Transceivers](./network/14_network_transceivers.md)
   - [Topic 15 — Fiber Connectors](./network/15_fiber_connectors.md)
+  - [Topic 16 — Copper Connectors](./network/16_copper_connectors.md)
