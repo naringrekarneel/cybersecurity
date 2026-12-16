@@ -28,8 +28,8 @@ We will follow this exact sequence:
 ### 1.4 Ports, Protocols & Traffic Types
 - **Topic 06:** [Introduction to IP (Internet Protocol)](./06_introduction_to_ip.md)
 - **Topic 07:** [Common Ports](./07_common_ports.md)
-- Other Useful Protocols *(Next: Topic 08)*
-- Network Communication
+- **Topic 08:** [Other Useful Protocols](./08_other_useful_protocols.md)
+- Network Communication *(Next: Topic 09)*
 
 ### 1.5 Transmission Media & Physical Layer
 - Wireless Networking
