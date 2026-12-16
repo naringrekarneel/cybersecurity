@@ -22,8 +22,8 @@ We will follow this exact sequence:
 - **Topic 03:** [Networking Functions](./03_networking_functions.md)
 
 ### 1.3 Cloud Concepts
-- Designing the Cloud *(Next: Topic 04)*
-- Cloud Models
+- **Topic 04:** [Designing the Cloud](./04_designing_the_cloud.md)
+- Cloud Models *(Next: Topic 05)*
 
 ### 1.4 Ports, Protocols & Traffic Types
 - Introduction to IP
