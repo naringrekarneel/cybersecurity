@@ -18,8 +18,8 @@ We will follow this exact sequence:
 - **Topic 01:** [Understanding the OSI Model](./01_understanding_the_osi_model.md)
 
 ### 1.2 Network Appliances & Applications
-- Networking Devices *(Next: Topic 02)*
-- Networking Functions
+- **Topic 02:** [Networking Devices](./02_networking_devices.md)
+- Networking Functions *(Next: Topic 03)*
 
 ### 1.3 Cloud Concepts
 - Designing the Cloud

@@ -6,3 +6,4 @@ Structured study notes, diagrams, and exam/interview prep for cybersecurity and 
 
 - **[Network (Domain 1.0 — Networking Concepts)](./network/00_roadmap.md)**
   - [Topic 01 — Understanding the OSI Model](./network/01_understanding_the_osi_model.md)
+  - [Topic 02 — Networking Devices](./network/02_networking_devices.md)
