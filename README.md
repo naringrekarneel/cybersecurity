@@ -15,3 +15,4 @@ Structured study notes, diagrams, and exam/interview prep for cybersecurity and 
   - [Topic 08 — Other Useful Protocols](./network/08_other_useful_protocols.md)
   - [Topic 09 — Network Communication](./network/09_network_communication.md)
   - [Topic 10 — Wireless Networking](./network/10_wireless_networking.md)
+  - [Topic 11 — Ethernet Standards](./network/11_ethernet_standards.md)
