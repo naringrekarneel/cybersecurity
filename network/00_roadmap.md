@@ -26,8 +26,8 @@ We will follow this exact sequence:
 - **Topic 05:** [Cloud Models](./05_cloud_models.md)
 
 ### 1.4 Ports, Protocols & Traffic Types
-- Introduction to IP *(Next: Topic 06)*
-- Common Ports
+- **Topic 06:** [Introduction to IP (Internet Protocol)](./06_introduction_to_ip.md)
+- Common Ports *(Next: Topic 07)*
 - Other Useful Protocols
 - Network Communication
 
