@@ -29,10 +29,10 @@ We will follow this exact sequence:
 - **Topic 06:** [Introduction to IP (Internet Protocol)](./06_introduction_to_ip.md)
 - **Topic 07:** [Common Ports](./07_common_ports.md)
 - **Topic 08:** [Other Useful Protocols](./08_other_useful_protocols.md)
-- Network Communication *(Next: Topic 09)*
+- **Topic 09:** [Network Communication](./09_network_communication.md)
 
 ### 1.5 Transmission Media & Physical Layer
-- Wireless Networking
+- Wireless Networking *(Next: Topic 10)*
 - Ethernet Standards
 - Optical Fiber
 - Copper Cabling
