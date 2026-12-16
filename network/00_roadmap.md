@@ -37,8 +37,8 @@ We will follow this exact sequence:
 - **Topic 12:** [Optical Fiber](./12_optical_fiber.md)
 - **Topic 13:** [Copper Cabling](./13_copper_cabling.md)
 - **Topic 14:** [Network Transceivers](./14_network_transceivers.md)
-- Fiber Connectors *(Next: Topic 15)*
-- Copper Connectors
+- **Topic 15:** [Fiber Connectors](./15_fiber_connectors.md)
+- Copper Connectors *(Next: Topic 16)*
 
 ### 1.6 Network Topologies & Architectures
 - Network Topologies
