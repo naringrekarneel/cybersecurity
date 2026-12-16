@@ -19,10 +19,10 @@ We will follow this exact sequence:
 
 ### 1.2 Network Appliances & Applications
 - **Topic 02:** [Networking Devices](./02_networking_devices.md)
-- Networking Functions *(Next: Topic 03)*
+- **Topic 03:** [Networking Functions](./03_networking_functions.md)
 
 ### 1.3 Cloud Concepts
-- Designing the Cloud
+- Designing the Cloud *(Next: Topic 04)*
 - Cloud Models
 
 ### 1.4 Ports, Protocols & Traffic Types
