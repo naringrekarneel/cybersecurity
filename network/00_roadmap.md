@@ -35,8 +35,8 @@ We will follow this exact sequence:
 - **Topic 10:** [Wireless Networking](./10_wireless_networking.md)
 - **Topic 11:** [Ethernet Standards](./11_ethernet_standards.md)
 - **Topic 12:** [Optical Fiber](./12_optical_fiber.md)
-- Copper Cabling *(Next: Topic 13)*
-- Network Transceivers
+- **Topic 13:** [Copper Cabling](./13_copper_cabling.md)
+- Network Transceivers *(Next: Topic 14)*
 - Fiber Connectors
 - Copper Connectors
 

@@ -17,3 +17,4 @@ Structured study notes, diagrams, and exam/interview prep for cybersecurity and 
   - [Topic 10 — Wireless Networking](./network/10_wireless_networking.md)
   - [Topic 11 — Ethernet Standards](./network/11_ethernet_standards.md)
   - [Topic 12 — Optical Fiber](./network/12_optical_fiber.md)
+  - [Topic 13 — Copper Cabling](./network/13_copper_cabling.md)
